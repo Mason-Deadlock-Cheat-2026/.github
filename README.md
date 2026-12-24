@@ -1,0 +1,2 @@
+# .github
+Mason Deadlock Cheat 2026 — Aimbot and ESP for Deadlock — one menu, full control. Full build with every module unlocked, VAC bypassed, updated 24.12.2026 for Windows 10/11.
